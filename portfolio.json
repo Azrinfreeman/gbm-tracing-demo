@@ -1,0 +1,19 @@
+{
+  "title": "Genius Bahasa Melayu — Letter Tracing",
+  "tagline": "A Unity 6 game where children trace letters and collect animals named in Malay.",
+  "category": "games",
+  "stack": ["Unity 6", "C#", "URP 2D", "WebGL", "Android"],
+  "problem": "Young children learning to write need to practise letter strokes in the right order, with a reason to keep going.",
+  "solution": "Built on a letter-tracing template: children follow numbered strokes from A to Z, earn stars, and fill a reward meter that unlocks animals and words for each letter.",
+  "highlights": [
+    "Guided tracing for 26 uppercase letters, with stroke order enforced and a star rating.",
+    "Reward collection that unlocks a new picture and its Malay name after repeated practice.",
+    "Upgraded from Unity 2022.3 to Unity 6, with a playable WebGL build."
+  ],
+  "disclosureNote": "Built on Indie Studio's English Alphabet A-Z template from the Unity Asset Store. Published with Hanana Academy's permission. This repository holds only the web build.",
+  "aiDirectedNote": "Claude Code was used to fix bugs, run checks and prepare the web build.",
+  "liveUrl": "https://azrinfreeman.github.io/gbm-tracing-demo/",
+  "liveLabel": "Play Web Demo",
+  "embedType": "unity",
+  "mobileOk": false
+}
